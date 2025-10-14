@@ -1,8 +1,8 @@
 .naam {
-    color: blue;
+    color: yellow;
 }
 header{
-    position: fixed;
+    position: MOVE;
     top: 0;
     left: 0;
     width: 100%;
@@ -12,4 +12,16 @@ header{
 }
 main {
     padding-top: 15px;
+}
+body{
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-height: 100vh;
+    margin: 0;
+}
+footer{
+    background-color: #333;
+    color: #FFF;
+    text-align: center;
+    padding: 10px;
 }
